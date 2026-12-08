@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Pequenas Colheradas, guia de introdução alimentar com orientações, receitas e três bônus.">
+<title>Pequenas Colheradas | Guia de Introdução Alimentar</title>
+<style>
+:root {
+  --cream: #fff3ee;
+  --paper: #fffaf5;
+  --rose: #8d1749;
+  --ink: #492d3b;
+  --gold: #966400;
+  --line: #e8c9a2;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 1.0625rem/1.65 system-ui, sans-serif; }
+body {
+  background-color: var(--cream);
+  background-image: linear-gradient(#fff3ee63, #fff3ee63), url("fundo-frutas.webp");
+  background-size: auto, clamp(420px, 72vw, 740px) auto;
+  background-position: center top;
+}
+.wrap { width: min(1100px, calc(100% - 32px)); margin-inline: auto; }
+header, footer { background: #fff8f2e8; }
+header .wrap, footer .wrap { padding-block: 14px; }
+header strong { color: var(--rose); }
+header span { display: block; font-size: .9rem; }
+.banner { display: block; width: 100%; height: auto; }
+section { margin-block: clamp(24px, 5vw, 60px); }
+.panel { padding: clamp(22px, 5vw, 56px); background: #fffaf5eb; border: 1px solid var(--line); border-radius: 24px; }
+h1, h2, h3 { color: var(--gold); margin: 0 0 14px; font-family: Georgia, serif; line-height: 1.15; }
+h1 { font-size: clamp(2rem, 4.5vw, 3.65rem); }
+h2 { font-size: clamp(1.65rem, 3.3vw, 2.6rem); }
+h3 { font-size: 1.25rem; }
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+.hero { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: clamp(20px, 5vw, 64px); }
+.tablet { margin: 0 auto; width: min(100%, 310px); padding: 13px; border: 2px solid #9f6c4b; border-radius: 25px; background: #422c3a; box-shadow: 0 14px 24px #60223e2e; }
+.tablet img { display: block; width: 100%; height: auto; padding: 12px; border-radius: 14px; background: #ffe6dd; }
+.contents { padding-left: 1.25em; margin-bottom: 0; }
+.contents li { padding-block: 5px; }
+.contents li::marker { color: var(--rose); }
+.contents strong { color: var(--gold); }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 24px; }
+.card { padding: 19px; border: 1px solid var(--line); border-radius: 15px; background: var(--paper); overflow-wrap: anywhere; }
+.bonus .card { background: #fce9ee; }
+.bonus .card h3 { margin: 0; }
+.offer { text-align: center; background: #fce9eef5; }
+.offer > p { max-width: 44rem; margin-inline: auto; }
+.price { display: block; margin-bottom: 16px; color: var(--gold); font: 700 clamp(2.5rem, 6vw, 4rem)/1 Georgia, serif; }
+.button { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 10px 22px; border-radius: 999px; background: var(--rose); color: #fff; font-weight: 700; text-decoration: none; }
+.button:hover { background: #691035; }
+.button:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+@media (max-width: 730px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tablet { width: min(100%, 250px); }
+}
+@media (max-width: 480px) {
+  .wrap { width: calc(100% - 24px); }
+  .panel { padding: 20px; }
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .offer .button { width: 100%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reveal-pending { opacity: 0; transform: translateY(20px); }
+  .revealed { animation: reveal-in .55s ease-out both; }
+  .cards .revealed:nth-child(3n + 2) { animation-delay: 70ms; }
+  .cards .revealed:nth-child(3n) { animation-delay: 140ms; }
+  .reveal-pending:focus-within, .revealed:focus-within, .reveal-pending:target {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+  @keyframes reveal-in {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: none; }
+  }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card, .button { transition: box-shadow .2s ease, background-color .2s ease; }
+  .card:hover { box-shadow: 0 6px 18px #60223e22; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><strong>Deise Souza</strong><span>Nutricionista · CRN-3 67583</span></div></header>
+<main>
+<img class="banner" src="banner-frutas.webp" width="1059" height="311" alt="Pequenas Colheradas, Guia de Introdução Alimentar Descomplicado">
+<div class="wrap">
+<section class="panel hero">
+  <div>
+    <h1>Introdução alimentar mais leve, segura e descomplicada para você e seu bebê!</h1>
+    <p>Uma fase cheia de descobertas também pode trazer dúvidas e inseguranças. O Pequenas Colheradas foi criado para acompanhar você nessa jornada, reunindo informações, orientações e receitas para apoiar a introdução alimentar do seu bebê de forma mais tranquila e consciente.</p>
+  </div>
+  <figure class="tablet"><img src="mockup.webp" width="650" height="643" alt="Capa do e-book Pequenas Colheradas na tela de um tablet"></figure>
+</section>
+<section class="panel">
+  <h2>Cada descoberta importa. E você não precisa passar por essa fase sem apoio!</h2>
+  <p>Começar a introdução alimentar pode despertar muitas dúvidas: por onde começar, quais alimentos oferecer, como preparar as refeições e como respeitar o tempo do bebê?</p>
+  <p>O Pequenas Colheradas reúne informações para ajudar você a compreender melhor essa etapa, fazer escolhas mais conscientes e tornar esse momento mais acolhedor para toda a família.</p>
+</section>
+<section class="panel">
+  <h2>Com o Pequenas Colheradas, você terá acesso a:</h2>
+  <ul class="contents">
+    <li><strong>Capítulo 1:</strong> Introdução à Alimentação do Bebê</li>
+    <li><strong>Capítulo 2:</strong> Fundamentos da Introdução Alimentar</li>
+    <li><strong>Capítulo 3:</strong> Nutrição e Alimentos Seguros</li>
+    <li><strong>Capítulo 4:</strong> Utensílios Essenciais para a Introdução Alimentar</li>
+    <li><strong>Capítulo 5:</strong> Água na Introdução Alimentar</li>
+    <li><strong>Capítulo 6:</strong> As Fezes do Bebê na Introdução Alimentar</li>
+    <li><strong>Capítulo 7:</strong> Lidando com Alergias Alimentares</li>
+    <li><strong>Capítulo 8:</strong> Esquema Geral de Refeições por Idade do Bebê</li>
+    <li><strong>Capítulo 9:</strong> Receitinhas de Papinhas 6M+</li>
+    <li><strong>Capítulo 10:</strong> Conclusão e Recursos Adicionais</li>
+  </ul>
+</section>
+<section class="panel">
+  <h2>Veja o que você vai aprender com o Pequenas Colheradas</h2>
+  <div class="cards">
+    <article class="card"><h3>Introdução alimentar</h3><p>Compreenda os primeiros passos dessa nova fase.</p></article>
+    <article class="card"><h3>Receitas saudáveis e nutritivas</h3><p>Ideias práticas para preparar as refeições do bebê.</p></article>
+    <article class="card"><h3>Alergias alimentares</h3><p>Conheça os cuidados relacionados à introdução de alimentos potencialmente alergênicos.</p></article>
+    <article class="card"><h3>Rotina alimentar</h3><p>Entenda como construir uma rotina de refeições.</p></article>
+    <article class="card"><h3>Alimentação responsiva</h3><p>Aprenda a observar os sinais de fome e saciedade do bebê.</p></article>
+    <article class="card"><h3>Seletividade alimentar</h3><p>Informações para compreender e lidar com essa questão.</p></article>
+  </div>
+</section>
+<section class="panel bonus">
+  <h2>E tem mais! Você também recebe bônus exclusivos!</h2>
+  <div class="cards">
+    <article class="card"><h3>Finger Foods</h3></article>
+    <article class="card"><h3>Lista e guia de compras para a introdução alimentar</h3></article>
+    <article class="card"><h3>Rotina de sono e alimentação</h3></article>
+  </div>
+</section>
+<section class="panel offer" id="oferta">
+  <h2>Tenha acesso ao Pequenas Colheradas!</h2>
+  <p>Tenha em mãos um material preparado com carinho para apoiar você em uma das fases mais especiais do desenvolvimento do seu bebê.</p>
+  <strong class="price">R$ 37,00</strong>
+  <a class="button" href="https://pay.kiwify.com.br/zrixbvp">SIM, QUERO TER ACESSO AO GUIA!</a>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Pequenas Colheradas · Guia de Introdução Alimentar</div></footer>
+<script src="reveal.js" defer></script>
+</body>
+</html>
