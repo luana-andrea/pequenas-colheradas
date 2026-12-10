@@ -38,6 +38,15 @@ h3 { font-size: 1.25rem; }
 p { margin: 0 0 1em; }
 p:last-child { margin-bottom: 0; }
 .hero { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: clamp(20px, 5vw, 64px); }
+.about { display: grid; grid-template-columns: minmax(240px, .72fr) minmax(0, 1.28fr); align-items: center; gap: clamp(28px, 6vw, 72px); overflow: hidden; background: linear-gradient(135deg, #fffaf5eb, #fce9eef5); }
+.about-photo { position: relative; margin: 0; }
+.about-photo::before { content: ""; position: absolute; inset: 18px -18px -18px 18px; border: 2px solid var(--line); border-radius: 180px 180px 24px 24px; }
+.about-photo img { position: relative; display: block; width: 100%; height: clamp(390px, 55vw, 590px); object-fit: cover; object-position: center top; border-radius: 180px 180px 24px 24px; box-shadow: 0 18px 38px #60223e26; }
+.about-content { position: relative; }
+.eyebrow { display: inline-block; margin-bottom: 12px; color: var(--rose); font-size: .82rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+.about h2 { max-width: 17em; }
+.about p { max-width: 47rem; }
+.about-signature { margin-top: 22px; padding: 18px 22px; border-left: 4px solid var(--rose); border-radius: 0 14px 14px 0; background: #fff8f2d9; color: var(--rose); font-family: Georgia, serif; font-size: 1.12rem; }
 .tablet { margin: 0 auto; width: min(100%, 310px); padding: 13px; border: 2px solid #9f6c4b; border-radius: 25px; background: #422c3a; box-shadow: 0 14px 24px #60223e2e; }
 .tablet img { display: block; width: 100%; height: auto; padding: 12px; border-radius: 14px; background: #ffe6dd; }
 .contents { padding-left: 1.25em; margin-bottom: 0; }
@@ -56,6 +65,9 @@ p:last-child { margin-bottom: 0; }
 .button:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
 @media (max-width: 730px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
+  .about { grid-template-columns: minmax(0, 1fr); }
+  .about-photo { width: min(100%, 390px); margin-inline: auto; }
+  .about-photo img { height: clamp(390px, 110vw, 540px); }
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .tablet { width: min(100%, 250px); }
 }
@@ -97,6 +109,20 @@ p:last-child { margin-bottom: 0; }
     <p>Uma fase cheia de descobertas também pode trazer dúvidas e inseguranças. O Pequenas Colheradas foi criado para acompanhar você nessa jornada, reunindo informações, orientações e receitas para apoiar a introdução alimentar do seu bebê de forma mais tranquila e consciente.</p>
   </div>
   <figure class="tablet"><img src="mockup.webp" width="650" height="643" alt="Capa do e-book Pequenas Colheradas na tela de um tablet"></figure>
+</section>
+<section class="panel about" id="quem-sou-eu">
+  <figure class="about-photo">
+    <img src="Deise_foto.jpeg" width="1061" height="1280" alt="Deise Souza, nutricionista responsável pelo Pequenas Colheradas">
+  </figure>
+  <div class="about-content">
+    <span class="eyebrow">Quem sou eu</span>
+    <h2>Olá, eu sou a Deise Souza, nutricionista formada na Universidade Municipal de São Caetano do Sul em 2021.</h2>
+    <p>Entrei na faculdade em primeiro lugar no vestibular e conquistei bolsa mérito em todos os semestres da graduação, pelo meu desempenho nas notas.</p>
+    <p>Depois de formada, fiz capacitação em Nutrição Comportamental no Instituto Nutrição Comportamental, com Marle Alvarenga, uma das idealizadoras da abordagem no Brasil.</p>
+    <p>Atendi em consultórios e também trabalhei em restaurante — e foi vivendo a introdução alimentar com o meu filho, hoje com 9 meses, que eu entendi que era esse o meu caminho.</p>
+    <p>Sempre quis trabalhar com maternidade e bebês. Foi assim que nasceu o Colo que Nutre: “Acolhimento, cuidado e informação para cada fase da maternidade.”</p>
+    <p class="about-signature">O Pequenas Colheradas nasceu dessa junção: a nutricionista e a mãe, querendo que outras mães vivam essa fase com mais clareza e tranquilidade, sem o peso de achar que precisam saber tudo desde o começo.</p>
+  </div>
 </section>
 <section class="panel">
   <h2>Cada descoberta importa. E você não precisa passar por essa fase sem apoio!</h2>
